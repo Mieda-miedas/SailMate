@@ -8,6 +8,11 @@ This is your startup knowledge base: a lean, founder-focused library covering co
 
 ---
 
+## Project working context
+
+- [context.md](context.md) — project decisions, field observations, club conditions and source notes.
+- [lecture_sources.md](lecture_sources.md) — course requirements and lecture notes (recordings remain local).
+
 ## 00 — Company
 
 Company facts, product definition, and fundraising.
@@ -34,6 +39,8 @@ Business model, product-market fit, segments, and roadmap.
 - [segmentation/icp-b2b.md](01_strategy/segmentation/icp-b2b.md) — **B2B ICP template.** Content: firmographics, buyer persona, pain points, fit signals + agent CTA. Use when: B2B target customer definition, founder-led sales targeting.
 - [segmentation/icp-b2c.md](01_strategy/segmentation/icp-b2c.md) — **B2C ICP template.** Content: demographics, jobs-to-be-done, behavioral signals, PLG motion + agent CTA. Use when: consumer target customer definition.
 - [mvp-roadmap/roadmap.md](01_strategy/mvp-roadmap/roadmap.md) — **Now/Next/Later roadmap.** Content: validation milestones, committed vs discovery buckets, sequencing + agent CTA. Use when: near-term priorities, what to build next.
+
+- [market-sizing.md](01_strategy/market-sizing.md) — TAM/SAM/SOM working assessment.
 
 ## 02 — Discovery
 
@@ -96,3 +103,4 @@ Open this knowledge base in Product Map to work with AI agents using your projec
 **[Open project in Product Map](https://app.productmap.io/profile/assistant/9518e555-b181-5319-b3f9-ef6c8092bd46)**
 
 Project ID: `9518e555-b181-5319-b3f9-ef6c8092bd46`
+
